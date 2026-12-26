@@ -1,0 +1,8 @@
+{
+  "name": "premium-engineering-design-studio",
+  "version": "1.0.1",
+  "description": "A coordinated collection of 18 software engineering, product design, UI/UX, platform specialization, documentation, and testing skills.",
+  "author": { "name": "Personal Engineering & Design Studio" },
+  "license": "MIT",
+  "keywords": ["software-engineering", "architecture", "ui-ux", "frontend-design", "accessibility", "flutter", "rust", "tauri", "documentation", "testing", "design-systems"]
+}
